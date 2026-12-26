@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0C1729" stroke-width="1"/>
+    </pattern>
+    <pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#minorGrid)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#11213A" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#0C2240" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#060B14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="#060B14"/>
+  <rect width="1440" height="900" fill="url(#majorGrid)"/>
+  <rect width="1440" height="900" fill="url(#topGlow)"/>
+
+  <!-- Left edge PCB bus traces -->
+  <g stroke="#142C4C" stroke-width="1.5" fill="none" opacity="0.75">
+    <path d="M 0 160 L 58 160 L 96 198 L 96 340 L 64 372 L 64 520"/>
+    <path d="M 0 176 L 50 176 L 82 208 L 82 332 L 50 364 L 50 490"/>
+    <path d="M 40 620 L 40 760 L 88 808 L 210 808"/>
+    <circle cx="64" cy="520" r="4" fill="#060B14" stroke="#1D4B7A" stroke-width="1.5"/>
+    <circle cx="50" cy="490" r="3.5" fill="#0EA5E9" opacity="0.5"/>
+    <circle cx="210" cy="808" r="4" fill="#060B14" stroke="#1D4B7A" stroke-width="1.5"/>
+  </g>
+
+  <!-- Right edge PCB traces & IC pad hints -->
+  <g stroke="#142C4C" stroke-width="1.5" fill="none" opacity="0.75">
+    <path d="M 1440 120 L 1360 120 L 1318 162 L 1318 300"/>
+    <path d="M 1440 138 L 1370 138 L 1334 174 L 1334 270"/>
+    <path d="M 1380 560 L 1380 710 L 1320 770 L 1200 770"/>
+    <circle cx="1318" cy="300" r="4" fill="#0EA5E9" opacity="0.45"/>
+    <circle cx="1334" cy="270" r="4" fill="#060B14" stroke="#1D4B7A" stroke-width="1.5"/>
+    <circle cx="1200" cy="770" r="4" fill="#060B14" stroke="#1D4B7A" stroke-width="1.5"/>
+  </g>
+
+  <!-- Subtle IC fiducial targets -->
+  <g stroke="#1A3A60" stroke-width="1.2" fill="none" opacity="0.55">
+    <circle cx="120" cy="96" r="7"/>
+    <line x1="108" y1="96" x2="132" y2="96"/>
+    <line x1="120" y1="84" x2="120" y2="108"/>
+
+    <circle cx="1340" cy="820" r="7"/>
+    <line x1="1328" y1="820" x2="1352" y2="820"/>
+    <line x1="1340" y1="808" x2="1340" y2="832"/>
+  </g>
+</svg>
